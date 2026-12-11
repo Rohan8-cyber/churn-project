@@ -1,0 +1,65 @@
+{
+  "selected_model": "XGBoost",
+  "cv_roc_auc": 0.8499829375543403,
+  "holdout_at_tuned_threshold": {
+    "threshold": 0.6,
+    "precision": 0.5625,
+    "recall": 0.7219,
+    "f1": 0.6323,
+    "roc_auc": 0.8458,
+    "pr_auc": 0.6624
+  },
+  "holdout_at_0.5": {
+    "threshold": 0.5,
+    "precision": 0.5042,
+    "recall": 0.8021,
+    "f1": 0.6192,
+    "roc_auc": 0.8458,
+    "pr_auc": 0.6624
+  },
+  "majority_class_accuracy_baseline": 0.7346,
+  "confusion_matrix": [
+    [
+      825,
+      210
+    ],
+    [
+      104,
+      270
+    ]
+  ],
+  "oof_roc_auc_all_customers": 0.8481,
+  "top_global_shap_features": {
+    "Contract = Month-to-month": 0.5355,
+    "tenure": 0.4112,
+    "InternetService = Fiber optic": 0.2818,
+    "OnlineSecurity = No": 0.2084,
+    "Contract = Two year": 0.1898,
+    "TechSupport = No": 0.1515,
+    "MonthlyCharges": 0.1481,
+    "PaymentMethod = Electronic check": 0.1422,
+    "PaperlessBilling = No": 0.081,
+    "TotalCharges": 0.0689
+  },
+  "tier_stats": {
+    "High": {
+      "customers": 1542.0,
+      "actual_churn_rate": 0.6582360570687419,
+      "annual_revenue": 1454860.2
+    },
+    "Medium": {
+      "customers": 1502.0,
+      "actual_churn_rate": 0.35419440745672437,
+      "annual_revenue": 1259206.8
+    },
+    "Low": {
+      "customers": 3999.0,
+      "actual_churn_rate": 0.08052013003250813,
+      "annual_revenue": 2759332.2
+    }
+  },
+  "tier_thresholds": {
+    "high": 0.5,
+    "medium": 0.25
+  }
+}
